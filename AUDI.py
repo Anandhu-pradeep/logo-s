@@ -1,0 +1,31 @@
+import turtle
+def Audi():
+    t=turtle.Turtle()
+    t.pensize(10)
+    t.pencolor("black")
+    t.speed(2)
+    turtle.bgcolor("light blue")
+
+    t.hideturtle()
+    t.penup()
+    t.rt(-180)
+    t.fd(150)
+    t.rt(180)
+    t.pendown()
+
+    t.circle(60)
+    t.penup()
+    t.fd(90)
+    t.pendown()
+    t.circle(60)
+    t.penup()
+    t.fd(90)
+    t.pendown()
+    t.circle(60)
+    t.penup()
+    t.fd(90)
+    t.pendown()
+    t.circle(60)
+
+Audi()
+turtle.exitonclick()
